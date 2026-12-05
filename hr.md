@@ -47,3 +47,20 @@
 
 16. **Do you have any questions for us?**
     What does the team culture look like for the team I would be joining, and what are the key expectations for a new joiner in the first 90 days?
+
+
+1. **LEADERSHIP**
+   "During **my final-year group project**, I faced **a situation where our team was falling behind schedule because tasks were unclear and nobody was coordinating progress**, so I took ownership by **organizing a clear task tracker and setting up brief daily check-ins**. I **broke down the remaining milestones, paired team members based on their strengths, and stepped in to clear blockers**, which resulted in **us delivering the complete project two days ahead of our deadline**. This taught me **that effective leadership is about bringing structure, clarity, and support to a team rather than just giving instructions**."
+
+2. **TEAMWORK**
+   "While working with **the backend team** on **a multi-service application release during my internship**, we faced **delays due to misaligned deployment schedules and environment differences**. My role was **to coordinate the release workflow and standardize the setup**, so I **organized daily quick syncs to align our tasks and automated the testing checks before deployment**. As a result, **we completed the release ahead of schedule with zero downtime**. I learned **that proactive communication across teams prevents last-minute bottlenecks**."
+
+3. **SUCCESS**
+   "One achievement I'm proud of is **successfully transitioning from a frontend development background into Cloud and DevOps within a few months**. My goal was **to gain real-world, hands-on infrastructure experience and contribute to live environments before graduating**. I achieved it by **dedicating daily hours to practical labs, building end-to-end automated projects, and securing a dedicated DevOps internship**. The result was **successfully managing production-like workflows and earning strong feedback from my mentors**. This taught me **that consistent, hands-on practice can bridge any skill gap quickly**."
+
+4. **FAILURE**
+   "A situation that didn't go as planned was **early in my internship when I spent several hours trying to fix a configuration issue on my own, causing a minor delay in our daily schedule**. I made the mistake of **hesitating to ask for help because I wanted to prove I could solve everything independently**. I took responsibility by **immediately informing my senior, explaining the exact troubleshooting steps I had already tried, and asking for guidance**. Eventually, **we resolved the issue together within minutes and got back on track**. Since then, I've learned **to set a strict 30-minute limit for independent troubleshooting** and changed **my habit to communicate blockers early**."
+
+5. **STRUGGLE**
+   "One challenging situation I faced was **overcoming my hesitation around public speaking and presenting complex ideas in front of large groups**. It was difficult because **I often worried about making mistakes under pressure, which held me back during group discussions**. I handled it by **deliberately volunteering to lead project presentations during college and participating actively in team standups**. Eventually, **my confidence grew, and I became comfortable explaining my work clearly to both technical and non-technical audiences**. This experience taught me **that stepping directly into discomfort is the fastest way to turn a weakness into a reliable strength**."
+   
