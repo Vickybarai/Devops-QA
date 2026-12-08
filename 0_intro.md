@@ -7,6 +7,26 @@
 > 
 2. Tell me about your current project
 (Note: Keep the focus on your actual projects—Medpharm ERP or Flight Reservation Microservices—rather than an e-commerce app you didn't build).
+
+
+
+1.
+> "My main project is Medpharm ERP, a B2B medical supply chain platform. My role was to automate the AWS infrastructure and deployments.
+> I used Terraform instead of manual AWS console setup so the infrastructure is repeatable and error-free. I containerized the backend with Docker and ran it on AWS EKS so we could scale easily and do zero-downtime rolling updates. Jenkins automates the build and pushes versioned images to Amazon ECR to keep them private inside AWS.
+> For the frontend, we used S3 and CloudFront because serving static files through a CDN is faster and cheaper than running servers. For the database, we went with MongoDB Atlas because medical inventory and order data have flexible, changing fields that fit NoSQL well—and Atlas is fully managed. I connected it via VPC Peering so database traffic never touches the public internet. Finally, I used Datadog and CloudWatch to get real-time alerts on pod health and AWS logs."
+> 
+Quick "Why We Chose It" Cheat Sheet
+ * Terraform: Repeatable infrastructure, no manual click-ops mistakes.
+ * Docker + EKS: Consistent environments, auto-scaling, and zero-downtime rolling updates.
+ * Jenkins + ECR: Automated CI/CD on every push; private, fast image pulls inside AWS.
+ * S3 + CloudFront: Fast, low-cost static frontend hosting without managing web servers.
+ * MongoDB Atlas: Flexible schema for varied medical product/order data, with managed backups and scaling.
+ * VPC Peering: Private, secure DB traffic with lower latency (no public internet exposure).
+ * Datadog + CloudWatch: CloudWatch for AWS-level logs; Datadog for Kubernetes pod metrics and alerts.
+
+_
+
+2.
 > “Currently, I’m working on a Flight Reservation Microservices Platform consisting of four core services: Frontend, Flight Search, Booking, and Payment.
 > The architecture is containerized using multi-stage Docker builds to keep image sizes lightweight and secure, and it runs on an AWS EKS cluster. To manage external traffic securely, I configured an Nginx Ingress Controller with TLS termination. For automation, I built CI/CD pipelines using GitHub Actions to handle automated builds and deployments whenever code is updated.
 > Alongside this, I also worked on Medpharm ERP, a pharmaceutical supply chain platform hosted on AWS across a custom VPC with public and private subnets, S3, CloudFront, Route 53, and MongoDB Atlas, where infrastructure was provisioned via Terraform and monitored using Datadog.”
